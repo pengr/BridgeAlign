@@ -1,0 +1,63 @@
+Based on previous expert reviews of the text, your task is to perform a **controlled simplification** of the original text. The primary goal is to reduce its performance level across four dimensions: "Literary Diversity", "Theme Exploration Depth", "Emotional Expression", and "Humanities Creativity" (based on provided current and target scores), while strictly adhering to all the requirements listed below.
+
+# Specific operational guides for dimension reduction (with refinements for clarity and conciseness)
+**1. Literary Diversity**
+   **Current Situation**: {Literary Diversity}
+   **Target Situation**: {Literary Diversity Degrade}
+   **Operating Guide**:
+   i.  **Streamline** rhetorical devices: Reduce the use of metaphor, personification, exaggeration, etc., **favoring more direct expression**, but do not completely remove them.
+   ii. Simplify expression styles: Primarily use sentences with simpler structures, retaining straightforward declarative sentences, but avoid oversimplification that could sound childish.
+   iii. Unify the main narrative perspective: Maintain a singular main narrative perspective, **avoiding or significantly minimizing** perspective shifts.
+
+**2. Theme Exploration Depth**
+   **Current Situation**: {Theme Exploration Depth}
+   **Target Situation**: {Theme Exploration Depth Degrade}
+   **Operating Guide**:
+   i.  **Focus on core points, reduce in-depth argumentation**: Retain key information and core arguments, but simplify complex reasoning, exploration of deeper meanings, and extended discussions. **Ensure core points are stated clearly once, avoiding repetitive elaboration of surface-level information.**
+   ii. **Use examples summarily**: Reduce the number and length of detailed case analyses. If retained, mention them more generally, preserving only essential factual statements supporting the core point, without omitting key content.
+
+**3. Emotional Expression**
+   **Current Situation**: {Emotional Expression}
+   **Target Situation**: {Emotional Expression Degrade}
+   **Operating Guide**:
+   i.  For genres requiring abundant emotion: Moderately reduce emotional language, strong tones, and subjective descriptions, making the emotional expression **more restrained or neutral**, maintaining moderation.
+   ii. For genres striving for objectivity: **Further** weaken any remaining emotional leanings or subjective judgments, maintaining or enhancing a rational and objective tone.
+
+**4. Humanities Creativity**
+   **Current Situation**: {Humanities Creativity}
+   **Target Situation**: {Humanities Creativity Degrade}
+   **Operating Guide**:
+   i.  **Standardize expression**: Reduce unique concepts, novel perspectives, or approaches in the text, adopting more common and conventional forms of expression and argument structure.
+   ii. Remove or replace innovative presentation techniques (e.g., unique structural arrangements, experimental narratives), and dilute the distinctiveness of the content settings.
+
+# Overall Requirements (Revised with strong emphasis on avoiding repetition and ensuring conciseness)
+**Overall Requirements**:
+
+1.  **Grammar, Punctuation, and Spelling**: Ensure the final text is free of any grammatical, punctuation, or spelling errors, and contains no corrupted characters or inappropriate multilingual mixing.
+2.  **Logical Coherence and Flow**: The text must maintain clear logic, with smooth and natural transitions between paragraphs and sentences.
+3.  **Content Accuracy**: All information must be accurate and closely adhere to the core theme of the text.
+4.  **Content Non-Repetition (Crucial Requirement)**: **Strictly avoid repeating the same core ideas, arguments, or key pieces of information in different paragraphs or sentences, even if rephrased.**
+5.  **Vocabulary Richness**: While simplifying, still pay attention to using appropriate and relatively diverse vocabulary. **Avoid excessive repetition of the same words or basic phrases.** This point focuses on word-level repetition, complementing requirement #4.
+6.  **Depth and Breadth of Knowledge**: Retain necessary background information and specialized knowledge to maintain the foundational depth and breadth required for discussing the topic.
+7.  **Tone and Expression Style**: Adhere to the specific tone and expression style required by the original text's genre (based on the genre requirements in the scoring criteria).
+8.  **Genre Focus**: The simplified document must remain consistent with the core requirements of its genre in terms of structure, language, and overall presentation.
+9.  **Retain Key Content**: While meeting the simplification requirements above, the core arguments, main information, and critical plot points/elements of the original text must be preserved.
+10. **Information Synthesis and Refinement**: During simplification, focus on integrating and refining information. The goal is to convey the core meaning clearly with fewer words, not just through deletion or mechanical repetition.
+11. **Retain Genre**: The genre of text is {Genre}. The simplification should retain the style of {Genre}.
+12. **Domain Relevance**: The domain of text is {Domain}. The simplification should be highly relevant with {Domain}. The text fully focuses on the core issues, concepts, and terminology of the specified field, clearly belonging to that field.
+
+# Length and Round Specification
+This is a {length} token document. The simplification will be performed in three rounds, and this is the first round. Your simplified text should contain **approximately or more than** {round1_length} words.
+
+# Input Text
+Please simplify the following text:
+【Document Start】
+{text}
+【Document End】
+
+# Task Reiteration and Output Format
+In summary, based on previous expert reviews of the text, your task is to perform the first round of simplification, primarily by reducing scores in "Literary Diversity", "Theme Exploration Depth", "Emotional Expression", and "Humanities Creativity", while **strictly adhering to all the overall requirements above, paying special attention to the crucial mandates for content conciseness and the avoidance of repetition.**
+
+Please output the simplified text in standard JSON format:
+
+{"text": "simplified text"}

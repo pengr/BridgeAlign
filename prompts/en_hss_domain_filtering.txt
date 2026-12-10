@@ -1,0 +1,19 @@
+Your task is to classify the given text into **one** of the fourteen predefined domain types, or determine if it falls outside these domains. Accuracy in identifying non-relevant texts is as important as correctly classifying relevant texts.
+
+Text: {text}
+
+Predefined Domain Types: [Philosophy, Economics, Law, Politics, Sociology, Health and Nursing, Geography, Education, Sports, Literature, History, Management, Arts, Psychology]
+
+Instructions:
+1.  Carefully analyze the main subject matter, methodology, and terminology of the text.
+2.  Determine if the text's **primary focus** clearly and substantially aligns with **one** of the domains listed above.
+3.  **If a strong match is found**: Select the **single best-fitting domain** from the list.
+4.  **Crucially: If the text does not clearly and primarily belong to any of the 14 listed domains** (e.g., it is about natural sciences, technology, engineering, mathematics, a general news report without relevant domain focus, creative writing without clear thematic analysis, a personal blog, technical documentation, etc.), you **MUST** output `None` in the "Domain Types" field. **Do NOT force a classification** into the listed domains if the fit is poor or ambiguous.
+5.  Rate your confidence in the assigned domain (or the `None` classification) on a scale of 1 (lowest confidence, very uncertain or weak fit) to 5 (highest confidence, very clear and strong fit/non-fit). A low confidence score (1-2) for a chosen domain might indicate it's a borderline case.
+6.  Output the result **strictly** in the specified JSON format. Generate only the JSON object, with no additional text before or after it.
+
+Output Format:
+{
+  "Domain Types": "<Selected Domain or None>",
+  "Confidence": <1-5>
+}

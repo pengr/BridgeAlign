@@ -1,0 +1,163 @@
+Evaluate the document based on the following criteria, each with a maximum score of 5 points. Please provide a brief explanation for each criterion and output the final result in JSON format directly, where the score represents the score for each item, and the reason provides a simple explanation. Besides the genre, which is given separately.
+
+Grammar, Punctuation, and Spelling: Assess whether there are noticeable grammatical errors, improper punctuation use, or spelling mistakes in the article. Also, check if there's any garbled text or illogical multilingual mixing.
+5 points: No errors found at all;
+4 points: Only minor errors;
+3 points: Some noticeable errors but do not hinder understanding;
+2 points: Many errors affecting reading experience;
+1 point: Errors are pervasive and severely impact text quality, or the text includes extensive meaningless repetition, gibberish, or a mix of illogical language, rendering it largely unreadable.
+
+Logical Coherence and Fluency: Examine whether the text has a good logical structure and if the transitions between paragraphs are smooth.
+5 points: Very clear logic and fluent narrative;
+4 points: Mostly logical with only a few abrupt parts;
+3 points: Overall acceptable but with a few noticeable gaps;
+2 points: Logic is relatively disorganized, making it difficult to follow the author's line of thought, or there is noticeable redundancy or unnecessary repetition that interferes with reading fluency;
+1 point: Completely lacks organization, or due to extreme, meaningless repetition, internal contradictions, or a complete structural breakdown, the text's logic completely fails, rendering it incomprehensible.
+
+Content Accuracy: Ensure information is accurate and tightly centered around the topic.
+5 points: All information is very accurate and closely centered on the main idea;
+4 points: Mostly correct with only a few details needing correction;
+3 points: Some content deviates from the topic or contains small errors;
+2 points: Many important factual errors;
+1 point: Grossly inaccurate.
+
+Domain Relevance: Assess whether the text's content, terminology, concepts, and focus are closely related to the specific academic field it claims or implies (e.g., history, sociology, literature, philosophy, etc.).
+Predefined Domain Types: [Philosophy, Economics, Law, Politics, Sociology, Health and Nursing, Geography, Education, Sports, Literature, History, Management, Arts, Psychology]
+The domain of the document is {Domain}.
+
+5 points: Highly relevant. The text fully focuses on the core issues, concepts, and terminology of the specified field, clearly belonging to that field.
+4 points: Good relevance. The main focus is appropriate, but it may contain some marginal content or slight deviations.
+3 points: Moderately relevant. The text touches on the field but may include more unrelated content, or the focus is too broad, lacking specific connections to the field.
+2 points: Weak relevance. The connection to the field is weak or tenuous, with most content seeming unrelated to the topic.
+1 point: Almost non-relevant. The text content has little or no connection to the specified field.
+
+Literary Diversity: Evaluate the diversity and innovation in rhetorical devices (metaphors, personification, exaggeration, etc.), expression methods (narrative, exposition, argumentation, etc.), article structure (transition, flashback, etc.), narrative perspective, and person.
+5 points: The work shows high diversity and innovation in various aspects, making the text rich and vivid;
+4 points: Good diversity in most areas with some slight monotony or traditionalism;
+3 points: Some diversity but overall rather plain, lacking enough innovation;
+2 points: Poor diversity, and both rhetorical devices and expression methods are monotonous, with traditional structure and perspective;
+1 point: Almost no diversity, rhetorical devices and expression methods are very monotonous, and the structure and perspective are dull.
+
+Vocabulary Richness: Check if the article uses varied vocabulary instead of repeatedly using the same words.
+5 points: Extremely diverse vocabulary;
+4 points: Mostly rich vocabulary;
+3 points: Basically sufficient but somewhat monotonous;
+2 points: Quite limited;
+1 point: Extremely limited vocabulary; heavy reliance on a very restricted set of words, or features extreme, meaningless repetition of words/phrases, completely sacrificing expressive richness.
+
+Knowledge Depth and Breadth: Measure the degree of expertise and detail in the background information provided.
+5 points: Provides a wealth of in-depth and detailed related knowledge;
+4 points: Quite comprehensive information but lacks depth;
+3 points: Basic introduction is relatively sufficient;
+2 points: Overly brief;
+1 point: Almost no additional information.
+
+Theme Exploration Depth: Evaluate whether the work deeply explores its core issue rather than skimming the surface.
+5 points: Profound insights and thought-provoking;
+4 points: Some depth but could still go further;
+3 points: Remains at a superficial discussion;
+2 points: Very superficial treatment;
+1 point: Did not touch the essence at all.
+
+Humanities Creativity: Different from the creativity of scientific and engineering works, the creativity of humanities works is about observing the world from a unique perspective, designing plots and themes innovatively, and using creative expression techniques to convey thoughts and emotions, thereby inspiring readers or audiences to think and feel, bringing new value to human culture and the spiritual world.
+5 points: Highly creative. The work exhibits unprecedented novelty in viewpoints, plot, and achieves a high level of innovation in artistic style and expression, having a profound impact on the cultural field;
+4 points: Quite creative. Exhibits a high degree of originality and uniqueness in content or form, effectively capturing readers' attention and provoking deeper thoughts;
+3 points: Basic creativity. Can propose interesting viewpoints or relatively novel forms from more common perspectives but has not reached the level of being refreshingly new;
+2 points: Some attempts but not very successful. Though there have been some innovative attempts, the overall impression remains quite ordinary, leaving no deep impression;
+1 point: Almost no creativity. Content is outdated, lacks novelty, and the expression technique is mediocre, unable to arouse readers' interest or thought.
+
+Genre Recognition: Identify the genre of the document, such as poetry, fiction, essay, advertisement, news report, public document, official document, literature, academic paper, report, etc.
+
+Note: The scores for "Tone and Expression", "Emotional Expression", and "Genre Focus" must relate to the genre.
+
+Tone and Expression:
+5 points: Perfectly matches the required style for the genre.
+For advertisements, essays, novels, plays, and screenplays, speeches, etc.: Uses appropriate tone words, colloquial or humorous expressions.
+For news reports, official documents, literature, academic papers, reports, etc.: Uses precise wording, maintaining written expression as much as possible rational and objective.
+4 points: Mostly meets the requirements with only slight deviations from the expected style.
+3 points: Expression method basically meets genre needs but with some inconsistencies.
+2 points: Significantly deviates from the expected style but still partially acceptable.
+1 point: Almost entirely does not meet the expression style required by the genre.
+
+Emotional Expression:
+5 points: Emotionally rich and appropriate, perfectly matching the emotional depth required by the genre.
+For advertisements, essays, novels, plays, and screenplays, speeches, etc.: Emotion is abundant and appropriate.
+For news reports, official documents, literature, academic papers, reports, etc.: Uses precise wording to minimize personal emotional expression.
+4 points: Emotionally appropriate with minor shortcomings or excesses.
+3 points: Medium level, neither particularly outstanding nor notably flawed.
+2 points: Weak emotional expression, or overly emotional for certain genres.
+1 point: Extremely lacking in appropriate emotional color, or severely improper emotional expression.
+
+Genre Focus:
+5 points: The document is highly consistent with the genre's focus in structure, language, and overall presentation, fully meeting the requirements of its genre.
+Announcements, notices, contracts need to emphasize rigor and professionalism, especially in standardized format, ensuring accuracy and ease of understanding.
+Reports, plans, and summaries require clarity, detailed content, and some format norms to reflect their seriousness.
+Regulations demand clarity and explicit statement for ease of compliance.
+Speeches pursue language appeal and expressiveness to resonate with the audience, and language expression needs to be colloquial with a certain diversity (writing techniques, rhetorical diversity, structure diversity, vocabulary diversity, etc.), but does not require the same level of diversity as pure literary creation.
+Literary creations such as novels, poetry, and essays focus more on emotional expression and aesthetic beauty, attracting readers through rich plot settings and graceful language style and requiring ample diversity (writing techniques, rhetorical diversity, structure diversity, etc.).
+Biographies and historical novels need to ensure both story appeal and factual accuracy with necessary diversity (writing techniques, rhetorical diversity, structure diversity, etc.).
+Sci-fi and fantasy rely on novel and unique world settings to spark readers' imagination, needing to abide by certain scientific laws and requiring necessary diversity (writing techniques, rhetorical diversity, structure diversity, etc.).
+Travelogues and essays record personal experiences or insights, reflecting personal color, and require necessary diversity (writing techniques, rhetorical diversity, structure diversity, etc.).
+4 points: Generally good performance but slightly lacking in some details.
+3 points: Basically meets requirements but with clear room for improvement.
+2 points: Fails to meet expected standards in multiple key areas.
+1 point: Severely violates the basic rules or conventions of the genre.
+
+The domain of the document is {Domain}.
+[Document Start]
+{text}
+[Document End]
+
+Example Output:
+
+{
+    "Grammar, Punctuation, and Spelling": {
+        "score": _,
+        "reason": ""
+    },
+    "Logical Coherence and Fluency": {
+        "score": _,
+        "reason": ""
+    },
+    "Content Accuracy": {
+        "score": _,
+        "reason": ""
+    },
+    "Domain Relevance": {
+        "score": _,
+        "reason": ""
+    },
+    "Literary Diversity": {
+        "score": _,
+        "reason": ""
+    },
+    "Vocabulary Richness": {
+        "score": _,
+        "reason": ""
+    },
+    "Knowledge Depth and Breadth": {
+        "score": _,
+        "reason": ""
+    },
+    "Theme Exploration Depth": {
+        "score": _,
+        "reason": ""
+    },
+    "Humanities Creativity": {
+        "score": _,
+        "reason": ""
+    },
+    "Genre": "",
+    "Tone and Expression": {
+        "score": _,
+        "reason": ""
+    },
+    "Emotional Expression": {
+        "score": _,
+        "reason": ""
+    },
+    "Genre Focus": {
+        "score": _,
+        "reason": ""
+    }
+}

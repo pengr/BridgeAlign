@@ -1,0 +1,41 @@
+Your task is to generate a "reverse synthesis instruction" for a given text.
+
+# GUIDELINES FOR INSTRUCTION GENERATION
+
+## Part 1: The Core Instruction
+This section outlines the 'what' of the task—the specific, actionable requirements for generating the instruction.
+
+1.  **Objective**: The generated instruction should explicitly guide the writer to create a piece of writing that is highly similar to the given text.
+2.  **Domain**: The instruction must clearly specify the text's **Domain** as `{domain}` and **Genre** as `{genre}`.
+3.  **Core Content & Key Points**:
+    *   Summarize the central topic and the main thesis/argument of the text.
+    *   List the essential supporting points, key data, primary examples, or narrative events that **must** be included to preserve the original's substance.
+		*   Ensure all essential elements-such as key figures, significant events, central concepts, and defining terms—must be retained with exactness.
+		
+4.  **Structure & Narrative Voice**:
+    *   Describe the text's organizational structure (e.g., problem-solution, chronological, thematic).
+    *   Specify the **Narrative Voice** (e.g., first-person reflective, third-person objective narrator).
+5.  **Length Constraint**: Strictly enforce the word count. State clearly: "The final text must be approximately **{token_len} tokens (around {char_len} characters)**, matching the length of the original document."
+6.  **Concise without Repetition**: The instruction sentence itself must be concise and avoid unnecessary repetition.
+7.  **No Source Reference**: The instruction must not mention, imply, or hint to the "source document," "original text," "provided article," or any similar expressions.
+
+## Part 2: The Persona
+This section defines the 'how'—the persona the writer should adopt. It's a role-playing guide to capture the original author's spirit. Frame this entire section in the second person ("You are...").
+
+1.  **Stance**: Based on the text's content, describe the author's likely underlying stance or values when discussing the topic.
+2.  **Mindset & Tone**: Based on the text's overall emotional color and undertones, describe the author's probable underlying mindset and emotional tone.
+
+# INSTRUCTION GENERATION TASK
+
+Please generate the "reverse synthesis instruction" for the following document:
+【Document Start】
+{text}
+【Document End】
+
+# FINAL OUTPUT FORMAT
+Provide the output in a single JSON object with two keys: "Instruction" and "Persona".
+
+{
+  "Instruction": "(The core task instruction generated according to Part 1 guidelines)",
+  "Persona": "(The persona generated according to Part 2 guidelines, written in the second person.)"
+}

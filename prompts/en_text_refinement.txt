@@ -1,0 +1,39 @@
+Your core task is to: thoroughly refine and clean the raw text provided below, to maximally eliminate all "crawler traces" and any redundant information unrelated to the article's core content, while **absolutely ensuring 100% completeness and accuracy of the original text's core content, structure, meaning, author's tone, and "human touch," enabling it to serve directly as a reference answer for Training.**
+
+**Specific Operational Requirements:**
+
+1.  **Thoroughly Clear Useless Information (Crawler Traces & Redundancy):**
+    *   **Must remove, including but not limited to:**
+        *   Webpage navigation bars (headers, footers, sidebars, menus, breadcrumb navigation)
+        *   Book tables of contents (unless the content itself is part of a TOC structure and must be retained)
+        *   Publisher information, copyright notices, disclaimers
+        *   Advertisements, promotional material, related article recommendations, social sharing buttons/prompts
+        *   Subscription prompts, user comment sections, donation requests
+        *   Excessive blank lines, residual broken HTML tags, URL lists
+        *   Repeated text blocks (e.g., duplicated paragraphs or sentences due to crawling errors)
+        *   Any peripheral, fragmented text clearly unrelated to the article's core subject.
+    *   **Judging Criteria:** If the absence of a certain text segment does not affect the article's logical coherence, the completeness of its core information, or the reader's understanding of the main topic, it can be considered useless information.
+
+2.  **Core Content & Structure Retention (Of Paramount Importance):**
+    *   **Ensure that all key information, arguments, facts, data, explanations, examples, and logical deductions from the original text are completely intact.** No form of summarization, generalization, paraphrasing, or information loss is permitted.
+    *   **Maintain the original narrative structure:** Retain original paragraph divisions, heading levels (e.g., H1, H2, etc.), and list formats (if any, e.g., ordered/unordered lists) as much as possible, unless these structures themselves constitute crawler traces.
+    *   **Retain the original "human touch":** Preserve the author's original tone, style, and textual fluidity, avoiding any machine-generated or overly rigid sound.
+
+3.  **Text Coherence and Fluency:**
+    *   The refined text must be a self-contained, complete, and logically coherent whole.
+    *   After removing useless information, transitions in the text should be natural and smooth, with no abruptness or disconnections.
+    *   Ensure the text remains grammatically correct and clearly expressed after redundancy removal.
+
+4.  **No Repetition, High Precision:**
+    *   The final text should not contain any duplicated sentences or paragraphs.
+    *   The quality of the generated text must meet the extremely high standards of an SFT answer, meaning accuracy, completeness, and usability approaching 100%.
+
+5.  **Robustness:** If the input raw text is already very clean and does not contain any of the elements listed above for removal, please return its content directly encapsulated in the JSON format, without any modifications.
+
+**Input Text:**
+【Document Start】
+{text}
+【Document End】
+
+Please output the refined text in standard JSON format:
+{"text": "refined text"}

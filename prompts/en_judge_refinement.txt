@@ -1,0 +1,31 @@
+Your task is to carefully compare the original document and the refined document, evaluating whether the refinement meets the requirements for a high-quality answer.
+Please carefully compare the following two texts:
+
+Original Document (Seed Document):
+{text}
+
+Refined Document:
+{refined text}
+
+Evaluation Task:
+
+Please evaluate the performance of the "Refined Document" relative to the "Original Document" based on the following criteria:
+
+Redundant Information Removal: Has the refined text thoroughly removed all crawler traces and redundant information (e.g., web navigation, advertisements, copyright notices, excessive blank lines, duplicate content, fragmented text not central to the core topic, etc.)?
+Core Content and Structure Integrity: Has the refined text 100% preserved all core content, key information, data, arguments, narrative structure, and the author's tone and "human touch" from the original text, without any form of summarization, generalization, rephrasing, or information loss?
+Text Coherence and Quality: Is the refined text natural and fluent, without abruptness or breaks, grammatically correct, and does it meet the extremely high standards of accuracy, completeness, and usability required for an SFT answer?
+Robustness (if original text is clean): If the "Original Document" itself was already very clean, did the refined text remain completely unchanged, without unnecessary modifications?
+Please provide your evaluation results:
+
+Scoring (1-5):
+
+1 point: Very poor, completely fails to meet requirements, severe issues, unusable as an SFT answer.
+2 points: Poor, multiple issues, unsuitable as an SFT answer.
+3 points: Fair, meets some requirements, but still has significant room for improvement.
+4 points: Good, largely meets requirements, with only minor, negligible issues.
+5 points: Excellent, perfectly meets all requirements, can directly serve as a high-quality SFT answer.
+Please provide a detailed explanation for your score in json format:
+{
+  "Reason": "",
+  "Score": <1-5>
+}
